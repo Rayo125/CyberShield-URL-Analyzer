@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+       <h1 id ="title"></h1>
+        <p>SOC-Inspired URL Threat Assessment Tool</p>
+        <input type="text" id="urlInput" placeholder="Enter Domain or Full URL">
+        <button onclick="analyzeURL()">Analyze</button>
+         </div>
+    <div id="threatBarContainer">
+        <div id="threatBar"></div>
+    </div>
+    <h3 id="scoreText">Threat Score: 0/100</h3>
+        <div id="result">Waiting for analysis...</div>
+   
+    <script src="script.js"></script>
+    <footer>CyberShield URL Analyzer v1.0
+        <br> Developed by Sajal Shrivastava
+    </footer>
+    <button onclick="downloadReport()">Download Report</button>
+</body>
+</html>
